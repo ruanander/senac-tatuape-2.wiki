@@ -411,7 +411,7 @@ Não mantém camadas.
 
 # Texto, Estilos de Camada, Grupos, Fundos e Pincel Personalizado
 
-## Ideia Principal
+ Ideia Principal
 
 Trabalhar com texto, efeitos de camada, organização de camadas em grupos, adição de imagem de fundo, correção de modo de cor, apagamento com cor de fundo, apagamento suave em degradê e criação de pincel personalizado a partir de uma imagem.
 
@@ -419,24 +419,24 @@ A ideia principal é entender que o Photoshop não serve apenas para pintar ou a
 
 ---
 
-# Ferramenta Texto
+ Ferramenta Texto
 
 A Ferramenta Texto serve para escrever palavras ou frases dentro do projeto.
 
-## Localização
+ Localização
 
 Ícone:
 
 **T**
 
-## Como usar
+ Como usar
 
 1. Selecionar a ferramenta Texto.
 2. Clicar na área da imagem.
 3. Digitar o texto desejado.
 4. Editar a aparência na barra superior.
 
-## O que posso modificar?
+ O que posso modificar?
 
 - Fonte
 - Tamanho da letra
@@ -447,7 +447,7 @@ A Ferramenta Texto serve para escrever palavras ou frases dentro do projeto.
 - Suavização das bordas
 - Posição do texto
 
-### Exemplo
+ Exemplo
 
 Se eu escrever um nome no projeto, posso deixá-lo:
 
@@ -460,13 +460,13 @@ Se eu escrever um nome no projeto, posso deixá-lo:
 
 ---
 
-# Camada de Texto
+ Camada de Texto
 
 Quando eu escrevo algo com a ferramenta Texto, o Photoshop cria automaticamente uma camada de texto.
 
 Essa camada aparece no painel de camadas.
 
-## Vantagens
+ Vantagens
 
 - Mover apenas o texto
 - Alterar a cor do texto
@@ -479,15 +479,15 @@ Essa camada aparece no painel de camadas.
 
 ---
 
-# Estilos de Camada
+ Estilos de Camada
 
-## O que é o botão FX?
+ O que é o botão FX?
 
 O botão **FX** serve para adicionar efeitos de camada.
 
 Esses efeitos personalizam visualmente uma camada sem alterar seus pixels diretamente.
 
-## Como adicionar efeitos
+ Como adicionar efeitos
 
 1. Selecionar a camada.
 2. Clicar em **FX**.
@@ -495,7 +495,7 @@ Esses efeitos personalizam visualmente uma camada sem alterar seus pixels direta
 4. Configurar.
 5. Confirmar.
 
-## Efeitos mais usados
+ Efeitos mais usados
 
 - Traçado
 - Sombra projetada
@@ -505,7 +505,7 @@ Esses efeitos personalizam visualmente uma camada sem alterar seus pixels direta
 - Sobreposição de degradê
 - Chanfro e entalhe
 
-### Traçado
+ Traçado
 
 Cria uma borda ao redor do texto.
 
@@ -521,7 +521,7 @@ Ajuda a destacar o texto e criar profundidade.
 
 ---
 
-# Modo de Cor da Imagem
+ Modo de Cor da Imagem
 
 Às vezes uma imagem não aceita pintura corretamente.
 
@@ -531,7 +531,7 @@ Isso pode acontecer quando está em:
 - Cores indexadas
 - Outro modo limitado
 
-## Converter para RGB
+ Converter para RGB
 
 Caminho:
 
@@ -539,7 +539,7 @@ Caminho:
 Imagem → Modo → Cores RGB
 ```
 
-## Por que usar RGB?
+ Por que usar RGB?
 
 RGB significa:
 
@@ -551,15 +551,15 @@ RGB significa:
 
 ---
 
-# Renomeando Camadas
+ Renomeando Camadas
 
-## Como fazer
+ Como fazer
 
 1. Dar dois cliques no nome da camada.
 2. Digitar o novo nome.
 3. Pressionar Enter.
 
-## Exemplos
+ Exemplos
 
 - Fundo
 - Texto
@@ -570,14 +570,14 @@ RGB significa:
 
 ---
 
-# Selecionando Várias Camadas
+Selecionando Várias Camadas
 
-## Como fazer
+ Como fazer
 
 1. Segurar **Ctrl**.
 2. Clicar nas camadas desejadas.
 
-## Utilidades
+ Utilidades
 
 - Mover várias camadas
 - Agrupar
@@ -587,9 +587,9 @@ RGB significa:
 
 ---
 
-# Grupos de Camadas
+ Grupos de Camadas
 
-## Criar Grupo
+ Criar Grupo
 
 Atalho:
 
@@ -603,35 +603,35 @@ Ou:
 Camada → Agrupar Camadas
 ```
 
-## O que é um grupo?
+ O que é um grupo?
 
 Funciona como uma pasta dentro do Photoshop.
 
-### Exemplo
+ Exemplo
 
-#### Grupo Personagem
+ Grupo Personagem
 
 - Original
 - Cor da roupa
 - Sombra
 - Detalhes
 
-#### Grupo Texto
+ Grupo Texto
 
 - Nome
 - Borda
 - Sombra
 
-#### Grupo Fundo
+ Grupo Fundo
 
 - Imagem de fundo
 - Efeitos
 
 ---
 
-# Adicionando uma Imagem de Fundo
+ Adicionando uma Imagem de Fundo
 
-## Abrir uma imagem de fundo
+ Abrir uma imagem de fundo
 
 ```text
 Arquivo → Abrir
@@ -639,7 +639,7 @@ Arquivo → Abrir
 
 Selecionar a imagem desejada.
 
-## Colocar o desenho em cima do fundo
+ Colocar o desenho em cima do fundo
 
 1. Abrir a imagem principal.
 2. Abrir a imagem de fundo.
@@ -647,20 +647,20 @@ Selecionar a imagem desejada.
 4. Soltar.
 5. Ajustar posição e tamanho.
 
-## Ordem das Camadas
+ Ordem das Camadas
 
 - Camadas superiores aparecem na frente.
 - Camadas inferiores aparecem atrás.
 
 ---
 
-# Apagando Partes com Cor de Fundo
+ Apagando Partes com Cor de Fundo
 
-## Bloquear Pixels Transparentes
+ Bloquear Pixels Transparentes
 
 Impede alterações em áreas transparentes.
 
-## Cor de Fundo
+ Cor de Fundo
 
 Na barra de ferramentas existem dois quadrados:
 
@@ -669,21 +669,21 @@ Na barra de ferramentas existem dois quadrados:
 
 Ao usar a borracha em certas condições, o Photoshop pode preencher com a cor de fundo em vez de deixar transparente.
 
-### Utilidade
+ Utilidade
 
 Cobrir partes indesejadas sem criar transparência.
 
 ---
 
-# Apagando em Áreas com Degradê
+ Apagando em Áreas com Degradê
 
-## Problema
+ Problema
 
 O degradê possui várias tonalidades.
 
 Uma borracha com borda dura pode deixar marcas visíveis.
 
-## Solução
+ Solução
 
 Selecionar a Borracha e definir:
 
@@ -691,7 +691,7 @@ Selecionar a Borracha e definir:
 Dureza = 0%
 ```
 
-## Resultado
+ Resultado
 
 - Bordas suaves
 - Mistura natural
@@ -699,9 +699,9 @@ Dureza = 0%
 
 ---
 
-# Criando um Novo Documento
+ Criando um Novo Documento
 
-## Configuração
+Configuração
 
 ```text
 Arquivo → Novo
@@ -714,7 +714,7 @@ Configurar:
 - Unidade: Pixels
 - Resolução: 118 ppi
 
-## O que significa?
+ O que significa?
 
 Documento quadrado de:
 
@@ -726,7 +726,7 @@ Ideal para testar pincéis e criar artes.
 
 ---
 
-# Ferramenta Pincel
+ Ferramenta Pincel
 
 A Ferramenta Pincel permite:
 
@@ -736,25 +736,25 @@ A Ferramenta Pincel permite:
 - Criar texturas
 - Utilizar pincéis personalizados
 
-## Diferença para o Balde de Tinta
+ Diferença para o Balde de Tinta
 
-### Balde de Tinta
+ Balde de Tinta
 
 Preenche uma área inteira.
 
-### Pincel
+ Pincel
 
 Pinta manualmente.
 
 ---
 
-# Criando um Pincel Personalizado
+ Criando um Pincel Personalizado
 
-## O que é?
+O que é?
 
 Um pincel criado a partir de uma imagem.
 
-### Exemplos
+ Exemplos
 
 - Estrela
 - Coração
@@ -763,13 +763,13 @@ Um pincel criado a partir de uma imagem.
 - Símbolo
 - Textura
 
-## Imagem ideal
+ Imagem ideal
 
 Desenho preto sobre fundo branco.
 
 Quanto maior o contraste, melhor o resultado.
 
-## Passo a Passo
+ Passo a Passo
 
 1. Copiar uma imagem.
 2. Criar novo documento.
@@ -785,7 +785,7 @@ Editar → Definir Predefinição de Pincel
 
 ---
 
-# Usando o Pincel Personalizado
+Usando o Pincel Personalizado
 
 1. Abrir o documento 1000 × 1000.
 2. Selecionar a Ferramenta Pincel.
@@ -793,7 +793,7 @@ Editar → Definir Predefinição de Pincel
 4. Escolher uma cor.
 5. Pintar.
 
-## Como o Photoshop interpreta a imagem
+ Como o Photoshop interpreta a imagem
 
 - Partes escuras → aparecem mais.
 - Partes claras → ficam transparentes ou suaves.
@@ -802,74 +802,74 @@ Por isso, imagens com alto contraste funcionam melhor.
 
 ---
 
-# Passo a Passo Geral
+ Passo a Passo Geral
 
-## 1. Escrever Texto
+ 1. Escrever Texto
 
 - Selecionar T
 - Clicar na imagem
 - Digitar
 - Ajustar fonte, tamanho e cor
 
-## 2. Aplicar Efeitos
+ 2. Aplicar Efeitos
 
 - Selecionar camada
 - FX
 - Escolher efeito
 - Configurar
 
-## 3. Converter para RGB
+ 3. Converter para RGB
 
 ```text
 Imagem → Modo → Cores RGB
 ```
 
-## 4. Renomear Camadas
+ 4. Renomear Camadas
 
 - Dois cliques
 - Digitar nome
 - Enter
 
-## 5. Selecionar Várias Camadas
+ 5. Selecionar Várias Camadas
 
 - Segurar Ctrl
 - Clicar nas camadas
 
-## 6. Criar Grupo
+ 6. Criar Grupo
 
 ```text
 Ctrl + G
 ```
 
-## 7. Adicionar Fundo
+ 7. Adicionar Fundo
 
 - Abrir fundo
 - Arrastar desenho
 - Ajustar posição
 
-## 8. Apagar com Cor de Fundo
+ 8. Apagar com Cor de Fundo
 
 - Escolher cor
 - Usar borracha
 - Cobrir área desejada
 
-## 9. Apagar Suavemente
+ 9. Apagar Suavemente
 
 - Borracha
 - Dureza 0%
 
-## 10. Criar Documento
+ 10. Criar Documento
 
 - 1000 × 1000 px
 - 118 ppi
 
-## 11. Criar Pincel
+ 11. Criar Pincel
 
 ```text
 Editar → Definir Predefinição de Pincel
 ```
 
-## 12. Utilizar o Pincel
+ 12. Utilizar o Pincel
 
 - Selecionar pincel
 - Escolher cor
@@ -877,7 +877,7 @@ Editar → Definir Predefinição de Pincel
 
 ---
 
-# Resumo Relâmpago
+ Resumo Relâmpago
 
 - A ferramenta Texto usa o ícone **T**.
 - O texto cria uma camada própria.
